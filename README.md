@@ -47,7 +47,7 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 ## CIRCUIT DIAGRAM
 
-<img width="1600" height="1288" alt="image" src="https://github.com/user-attachments/assets/a54d744e-48cf-4e97-87e4-98f9bd022492" />
+<img width="3326" height="2766" alt="WhatsApp Image 2026-12-06 at 11 17 40 PM" src="https://github.com/user-attachments/assets/19a3e72f-954a-4f96-b537-6b46ed1f0b7d" />
 
 
 **Figure 1:** LVDT – construction and circuit diagram
@@ -76,7 +76,8 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 
 
-<img width="1536" height="750" alt="image" src="https://github.com/user-attachments/assets/f8d45641-f5c9-4fc7-888e-a2109e77aec3" />
+<img width="1024" height="768" alt="WhatsApp Image 2026-12-06 at 11 17 39 PM" src="https://github.com/user-attachments/assets/4ddb9568-23c8-45a9-9808-58b26f122467" />
+
 
 
 
@@ -90,8 +91,8 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### Displacement vs output voltage (positive and negative directions)
 
-<img width="1536" height="1155" alt="image" src="https://github.com/user-attachments/assets/82ff60d5-b9e6-4c6a-b56d-f7e73047adca" />
-<img width="1423" height="1571" alt="image" src="https://github.com/user-attachments/assets/96d5cb66-2479-4d6c-be16-2f5dd6d59c3a" />
+<img width="597" height="768" alt="WhatsApp Image 2026-12-06 at 11 17 40 PM 1" src="https://github.com/user-attachments/assets/515c266c-fee3-4916-a91f-8d09197ac791" />
+
 
 **Figure 4:** LVDT characteristics
 
